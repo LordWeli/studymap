@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" role="img" aria-label="/studymap flow: you run the command, the agent researches, builds and saves the HTML, then you study with saved progress">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker>
+    <style>
+      text{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:#0f172a}
+      .t{font-size:15px;font-weight:700;text-anchor:middle}
+      .s{font-size:12px;text-anchor:middle;fill:#475569}
+      .n{font-size:13px;font-weight:700;text-anchor:middle;fill:#fff}
+      .h{font-size:13px;font-weight:700;fill:#9a3412}
+    </style>
+  </defs>
+  <rect width="900" height="240" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+
+  <!-- You: run -->
+  <rect x="20" y="72" width="130" height="96" rx="12" fill="#e0f2fe" stroke="#0e7490" stroke-width="2"/>
+  <circle cx="38" cy="88" r="11" fill="#0e7490"/><text class="n" x="38" y="92">1</text>
+  <text class="t" x="85" y="116">You</text><text class="s" x="85" y="136">/studymap Go</text><text class="s" x="85" y="153">run the command</text>
+
+  <!-- Claude container -->
+  <rect x="190" y="32" width="520" height="176" rx="16" fill="#fff7ed" stroke="#d97757" stroke-width="2" stroke-dasharray="6 4"/>
+  <text class="h" x="210" y="56">AI agent</text>
+
+  <rect x="210" y="76" width="140" height="96" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+  <circle cx="228" cy="92" r="11" fill="#6d28d9"/><text class="n" x="228" y="96">2</text>
+  <text class="t" x="280" y="120">Research</text><text class="s" x="280" y="140">docs, courses</text><text class="s" x="280" y="157">sources recorded</text>
+
+  <rect x="380" y="76" width="140" height="96" rx="12" fill="#d1fae5" stroke="#047857" stroke-width="2"/>
+  <circle cx="398" cy="92" r="11" fill="#047857"/><text class="n" x="398" y="96">3</text>
+  <text class="t" x="450" y="120">Build</text><text class="s" x="450" y="140">phases · items</text><text class="s" x="450" y="157">code · project</text>
+
+  <rect x="550" y="76" width="140" height="96" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <circle cx="568" cy="92" r="11" fill="#b45309"/><text class="n" x="568" y="96">4</text>
+  <text class="t" x="620" y="120">Save</text><text class="s" x="620" y="140">./studymap/</text><text class="s" x="620" y="157">topic.html</text>
+
+  <!-- You: study -->
+  <rect x="750" y="72" width="130" height="96" rx="12" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+  <circle cx="768" cy="88" r="11" fill="#be123c"/><text class="n" x="768" y="92">5</text>
+  <text class="t" x="815" y="116">You</text><text class="s" x="815" y="136">study and tick items</text><text class="s" x="815" y="153">progress saved</text>
+
+  <g stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M150 120H188"/><path d="M350 124H378"/><path d="M520 124H548"/><path d="M710 120H748"/>
+  </g>
+  <text class="s" x="450" y="228">One self-contained HTML file · works offline · progress lives in your browser</text>
+</svg>
