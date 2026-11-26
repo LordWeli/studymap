@@ -4,6 +4,9 @@ All notable changes to this project are documented here. Format based on [Keep a
 
 ## [Unreleased]
 
+### Added
+- Screenshot of the top of a generated roadmap (`assets/preview.png`) in both READMEs.
+
 ### Changed
 - Delivery now only reports the saved path and the open command for the user's system; the skill no longer opens the browser or publishes the page as an artifact.
 - WSL: the open command converts the path with `wslpath -w` before calling `explorer.exe`.

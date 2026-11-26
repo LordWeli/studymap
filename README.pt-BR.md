@@ -34,6 +34,12 @@ Cada roadmap é **um único arquivo HTML autocontido** com:
 - um projeto prático dividido em etapas;
 - uma seção de **Fontes** com a base das informações.
 
+</br>
+
+![Topo de um roadmap gerado: anel de progresso geral, duração e visão geral das fases](assets/preview.png)
+
+<sub>Topo de um roadmap gerado com <code>/studymap English B2 in 8 months, 30 min a day</code>, com alguns itens já marcados.</sub>
+
 ## Instalação
 
 ```bash
@@ -76,6 +82,7 @@ skills/studymap/SKILL.md       as instruções
 skills/studymap/template.html  o template da página
 scripts/install.sh             copia a skill para a pasta de skills de um agente
 assets/flow.svg                diagrama usado nos READMEs
+assets/preview.png             print de um roadmap gerado, usado nos READMEs
 AGENTS.md                      instruções para qualquer agente de IA
 ```
 

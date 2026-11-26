@@ -34,6 +34,12 @@ Each roadmap is a **single self-contained HTML file** with:
 - a hands-on project broken into steps;
 - a **Sources** section listing what the content was based on.
 
+</br>
+
+![Top of a generated roadmap: overall progress ring, duration and the phase overview](assets/preview.png)
+
+<sub>Top of a roadmap generated with <code>/studymap English B2 in 8 months, 30 min a day</code>, with some items already checked.</sub>
+
 ## Install
 
 ```bash
@@ -76,6 +82,7 @@ skills/studymap/SKILL.md       the instructions
 skills/studymap/template.html  the page template (the only other file the skill uses)
 scripts/install.sh             copies the skill to an agent's skills folder
 assets/flow.svg                diagram used in the READMEs
+assets/preview.png             screenshot of a generated roadmap used in the READMEs
 AGENTS.md                      instructions for any AI agent
 ```
 
