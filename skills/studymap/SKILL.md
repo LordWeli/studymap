@@ -105,7 +105,6 @@ Conventions for the text in the data (apply to `t`, `w`, `u`, `goal`, `milestone
 - Phase colors with AA contrast for white text: `#475569 #0e7490 #6d28d9 #047857 #b45309 #be123c #1d4ed8 #a21caf`.
 - **Another language:** set `META.lang` and override the interface strings through `UI` (see `DEFAULT_UI` in the template for every key). Write all data text in that language.
 
-
 ## Verification (mandatory before delivering)
 
 1. **Script syntax:** extract the code between `<script>` and `</script>` and run `new Function(js)` in Node.
@@ -116,13 +115,15 @@ Conventions for the text in the data (apply to `t`, `w`, `u`, `goal`, `milestone
 ## Saving and delivery
 
 1. **Always save the page to a folder.** Default `./studymap/` in the current working directory (or the `--out` directory). Create it if needed (`mkdir -p`). File name: `<topic-slug>.html`, where the slug is lowercase ASCII with hyphens (`rust`, `english-b2`, `kubernetes-for-backend`). If the file already exists and the user is not asking for a revision, add a numeric suffix (`rust-2.html`) instead of overwriting. When revising, overwrite the same file and keep existing item order.
-2. **Tell the user the full path** and how to open it:
-   - WSL: `explorer.exe <file>` (or `wslview <file>`)
-   - macOS: `open <file>`
-   - Linux: `xdg-open <file>`
-   - Windows: `start <file>`
-3. **If an artifact/publishing tool is available** (e.g. in claude.ai), also publish the page as a private artifact and give the link. Republish to the same artifact when revising. Without such a tool, the saved file is the deliverable.
-4. **Keep the final reply short:** what the page contains (phases, number of items, project), the **assumptions** you made (level, time per week, language), the saved path (and artifact link if any), a note that progress is stored only in that browser, and a **"Sources:"** list with `[Title](URL)` for every source used, plus the reminder that examples and exercises were written by you and deserve a check. Do not repeat the phase contents in chat.
+2. **Only report the location. Do not open the browser** and do not publish the page anywhere (no artifact, no upload): the saved file is the deliverable. Give the full path and the command to open it, matching the user's system:
+   - **WSL** (`/proc/version` contains `microsoft`): a Linux path does not work with `explorer.exe`. Convert it first with `wslpath -w`:
+     - Windows path (to paste in the Explorer address bar or the browser): `wslpath -w <file>`
+     - Open command: `explorer.exe "$(wslpath -w <file>)"` (or `wslview <file>` if installed)
+   - **macOS:** `open <file>`
+   - **Linux:** `xdg-open <file>`
+   - **Windows:** `start <file>`
+3. Show only the command for the user's system, not the whole list.
+4. **Keep the final reply short:** what the page contains (phases, number of items, project), the **assumptions** you made (level, time per week, language), the saved path and the open command, a note that progress is stored only in that browser, and a **"Sources:"** list with `[Title](URL)` for every source used, plus the reminder that examples and exercises were written by you and deserve a check. Do not repeat the phase contents in chat.
 5. Offer one real next step in a line (e.g. adjust the duration, go deeper into a phase, generate a complementary roadmap).
 
 ## Quality checklist

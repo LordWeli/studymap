@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+- Delivery now only reports the saved path and the open command for the user's system; the skill no longer opens the browser or publishes the page as an artifact.
+- WSL: the open command converts the path with `wslpath -w` before calling `explorer.exe`.
+
 ## [1.0.0] - 2026-11-26
 
 ### Added
